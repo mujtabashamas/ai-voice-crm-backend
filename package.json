@@ -1,0 +1,47 @@
+{
+  "name": "ai-voice-crm-backend",
+  "version": "1.0.0",
+  "description": "AI-powered voice + SMS + email CRM ops backend with lead triage, scheduled workflow queues, RAG over a document knowledge base, and Google Calendar sync. Sample / reference implementation.",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "jest --verbose --forceExit",
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mujtabashamas/ai-voice-crm-backend.git"
+  },
+  "keywords": [
+    "ai-agent",
+    "openai",
+    "twilio",
+    "voice-ai",
+    "crm",
+    "rag",
+    "workflow-automation"
+  ],
+  "author": "Mujtaba Shamas",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.88.0",
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "googleapis": "^169.0.0",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1",
+    "express-fileupload": "^1.5.1",
+    "openai": "^6.14.0",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.17.2",
+    "resend": "^6.6.0",
+    "twilio": "^5.11.1",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.11"
+  }
+}

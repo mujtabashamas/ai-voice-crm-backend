@@ -1,0 +1,90 @@
+{
+  "fallbackNumber": "+12025550111",
+  "localPresenceNumbers": [
+    {
+      "number": "+12025550333",
+      "areaCodes": [
+        "949",
+        "714",
+        "657"
+      ],
+      "region": "Orange County",
+      "cities": [
+        "Irvine",
+        "Orange",
+        "Santa Ana",
+        "Anaheim"
+      ]
+    },
+    {
+      "number": "+12025550444",
+      "areaCodes": [
+        "619"
+      ],
+      "region": "San Diego",
+      "cities": [
+        "San Diego",
+        "Chula Vista",
+        "Oceanside"
+      ]
+    },
+    {
+      "number": "+12025550566",
+      "areaCodes": [
+        "619"
+      ],
+      "region": "San Diego",
+      "cities": [
+        "San Diego",
+        "Dulzura"
+      ]
+    },
+    {
+      "number": "+12025550111",
+      "areaCodes": [
+        "951",
+        "909",
+        "760",
+        "442"
+      ],
+      "region": "Inland Empire",
+      "cities": [
+        "Riverside",
+        "Corona",
+        "Moreno Valley",
+        "Temecula"
+      ]
+    },
+    {
+      "number": "+12025550666",
+      "areaCodes": [
+        "925",
+        "415",
+        "628",
+        "650",
+        "408",
+        "669",
+        "510",
+        "341",
+        "707"
+      ],
+      "region": "Bay Area",
+      "cities": [
+        "Walnut Creek",
+        "Concord",
+        "Antioch",
+        "Oakland"
+      ]
+    },
+    {
+      "number": "+12025550777",
+      "areaCodes": [
+        "619"
+      ],
+      "region": "San Diego",
+      "cities": [
+        "San Diego"
+      ]
+    }
+  ]
+}
